@@ -87,7 +87,7 @@ git push -u origin lecture07
 git fetch upstream
 git checkout main
 git merge upstream/main
-## rebase brach and force push
+## rebase branch and force push
 git checkout lecture07
 git rebase main
 git push -f
